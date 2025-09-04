@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+ --White: hsl(0, 0%, 100%);
+--Stone100: hsl(30, 54%, 90%);
+--Stone150: hsla(30, 93%, 44%, 0.136);
+--Stone600: hsl(32, 94%, 50%);
+--Stone900: hsl(14, 88%, 10%);
+--Brown800: hsl(14, 95%, 25%);
+--Rose800: hsla(332, 51%, 32%, 0.863);
+--Rose50: hsla(331, 92%, 50%, 0.055);
+}
+body{
+    background-color: var(--Stone150);
+    padding: 20px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--White);
+    border-radius: 2%;
+    flex-direction: column;
+}
+.container img{
+    border-radius: 5%;
+    width: 100%;
+}
+.container h2 {
+    padding-top: 10px;
+    color: var(--Stone900);
+}
+.container small{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: var(--Stone900);
+}
+.secondcontainer{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--Rose50);
+    border-radius: 5%;
+    height: 100px;
+}
+.secondcontainer h4{
+    padding: 10px 0px 0px 12px;
+    color: var(--Rose800);
+}
+.secondcontainer ul{
+    padding: 5px 0px 20px 25px;
+    color: var(--Rose800);
+}
+.secondcontainer small{
+   color: var(--Stone900);
+}
+.thirdcontainer{
+    padding: 5px;
+}
+.thirdcontainer h3{
+    color: var(--Brown800);
+    padding-top: 10px;
+}
+.thirdcontainer ul{
+    padding: 5px 0px 10px 14px;
+    color: var(--Brown800);
+}
+.thirdcontainer small{
+    color: var(--Stone900);
+}
+.fourthcontainer{
+    padding: 5px;
+}
+.fourthcontainer h3{
+    color: var(--Brown800);
+    padding-top: 15px;
+    padding-bottom: 10px;
+}
+.fourthcontainer ol{
+    padding: 5px 0px 10px 14px;
+    color: var(--Brown800);
+}
+.fourthcontainer small{
+color: var(--Stone900);
+}
+ .fifthcontainer{
+    padding: 5px;
+ }   
+.fifthcontainer h3{
+    color: var(--Brown800);
+    padding-top: 15px;
+    padding-bottom: 10px;
+}
+.fifthcontainer ul{
+    padding: 5px 0px 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    color: var(--Stone900);
+}
+ .fifthcontainer small{
+color:var(--Brown800);
+}
+.fifthcontainer p{
+    color: var(--Stone900);
+}
+
+
+@media(max-width:768px){
+body{
+    background-color: white;
+}
+.container{
+    width: 100%;
+   
+}
+}
